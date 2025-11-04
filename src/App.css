@@ -1,0 +1,44 @@
+#root {
+
+  margin: 0 0;
+  padding:0;
+  /* text-align: center; */
+}
+
+.half1 img{
+  width: 50%;
+  height: 100%;
+  background-color: rgb(7, 64, 6);
+  float: left;
+}
+.half2{
+  width: 38%;
+  padding: 6%;
+  float:right;
+  height: 100vh;
+  background-color: aliceblue;
+  color: black;
+  align-items: center;
+ 
+}
+.form input{
+  height: 45px;
+  width:-webkit-fill-available ;
+  border-color: #107250;
+  background-color: aliceblue;
+  color: black;
+}
+button{
+    width:-webkit-fill-available ;
+  background-color: #107250;
+  height: 45px;
+}
+.half2 h1 p{
+  padding: 10px;
+}
+.welcome{
+  padding: 1%;
+}
+.check{
+  width: auto;
+}
